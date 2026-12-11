@@ -355,18 +355,28 @@ footer{text-align:center;padding:2.5rem 2rem;font-size:12px;line-height:2;backgr
       }
     });
 
-    /* フォームの各項目に最初に触れたとき、1回だけ記録する */
+    /* フォームの各項目について、触れたとき・値を残して離れたときを1回ずつ記録する */
     document.addEventListener('DOMContentLoaded', function(){
-      var seen = {};
+      var seen = {}, filled = {};
       var fields = document.querySelectorAll('#form input, #form select, #form textarea');
       for (var i = 0; i < fields.length; i++) {
         (function(el){
+          if (el.type === 'hidden') return;
           el.addEventListener('focus', function(){
             var n = el.name || el.id || 'unknown';
             if (seen[n]) return;
             seen[n] = 1;
             try {
               if (window.gtag) gtag('event', 'field_focus', { field_name: n });
+            } catch (e) {}
+          });
+          el.addEventListener('blur', function(){
+            var n = el.name || el.id || 'unknown';
+            if (filled[n]) return;
+            if (!(el.value || '').trim()) return;
+            filled[n] = 1;
+            try {
+              if (window.gtag) gtag('event', 'field_filled', { field_name: n });
             } catch (e) {}
           });
         })(fields[i]);
