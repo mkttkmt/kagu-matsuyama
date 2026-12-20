@@ -623,6 +623,25 @@ footer{text-align:center;padding:2.5rem 2rem;font-size:12px;line-height:2;backgr
       </select>
     </div>
     <div class="form-group">
+      <label class="form-label">状態<span class="required">必須</span></label>
+      <select name="condition" required>
+        <option value="">選択してください</option>
+        <option>目立つ傷・汚れはない</option>
+        <option>小さな傷・汚れがある</option>
+        <option>目立つ傷・汚れ・破れがある</option>
+      </select>
+    </div>
+    <div class="form-group">
+      <label class="form-label">ご購入時期<span class="required">必須</span></label>
+      <select name="purchase_period" required>
+        <option value="">選択してください</option>
+        <option>5年以内</option>
+        <option>5〜10年</option>
+        <option>10年以上</option>
+        <option>わからない</option>
+      </select>
+    </div>
+    <div class="form-group">
       <label class="form-label">ブランド名・購入元<span class="optional">任意</span></label>
       <input type="text" name="brand" placeholder="例：カリモク、unico、大塚家具">
       <p class="form-note">分からなければ空欄で構いません。</p>
@@ -631,15 +650,6 @@ footer{text-align:center;padding:2.5rem 2rem;font-size:12px;line-height:2;backgr
       <label class="form-label">横幅（cm）<span class="optional">任意</span></label>
       <input type="text" name="width" inputmode="numeric" placeholder="例：180">
       <p class="form-note">だいたいで構いません。</p>
-    </div>
-    <div class="form-group">
-      <label class="form-label">状態<span class="required">必須</span></label>
-      <select name="condition" required>
-        <option value="">選択してください</option>
-        <option>目立つ傷・汚れはない</option>
-        <option>小さな傷・汚れがある</option>
-        <option>目立つ傷・汚れ・破れがある</option>
-      </select>
     </div>
     <div class="form-group">
       <label class="form-label">メールアドレス<span class="required">必須</span></label>
