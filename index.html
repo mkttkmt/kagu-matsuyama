@@ -38,6 +38,8 @@ body{font-family:"Noto Sans JP",sans-serif;background:var(--col-bg-page);color:v
 .target-card{background:var(--col-bg-card);border:1px solid #c8dcc8;border-radius:12px;padding:1.5rem 1rem;text-align:center}
 .target-card-title{font-size:15px;font-weight:500;margin-bottom:0.4rem;color:var(--col-text-main)}
 .target-card-desc{font-size:14px;color:var(--col-text-sub);line-height:1.7;text-align:left}
+.target-card-link{margin-top:0.5rem;text-align:left;font-size:13px}
+.target-card-link a{color:var(--col-accent);text-decoration:underline;text-underline-offset:3px}
 .gallery-section{background:var(--col-bg-gallery);padding:3rem 2rem;border-top:1px solid #c0d4c0;border-bottom:1px solid #c0d4c0}
 .gallery-title{font-family:"Noto Serif JP",serif;font-size:1.1rem;color:var(--col-text-main);margin-bottom:1.5rem;font-weight:600;text-align:center}
 .gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;max-width:700px;margin:0 auto}
@@ -257,15 +259,7 @@ footer{text-align:center;padding:2.5rem 2rem;font-size:12px;line-height:2;backgr
       "name": "大型の家具や、運べない家具でも引き取ってもらえますか？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "はい。ご自宅まで出張し、こちらで搬出します。他社で「大型だから」とお断りされた家具も、ブランド家具やしっかりした作りのものであればご相談ください。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "どのくらいの価格で買い取ってもらえますか？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "ご購入時の価格の1/10〜1/20程度になるのが一般的です。個人で運営しているため、リサイクルショップよりは高めにお引き取りできます。"
+        "text": "はい。ご自宅まで出張し、こちらで搬出します。他社で「大型だから」とお断りされた家具も、ブランド家具やしっかりした作りのものであればご相談ください。ただし、幅・奥行・高さの合計が350cmを超えるものは、配送の都合でお引き取りが難しい場合があります。"
       }
     },
     {
@@ -294,10 +288,10 @@ footer{text-align:center;padding:2.5rem 2rem;font-size:12px;line-height:2;backgr
     },
     {
       "@type": "Question",
-      "name": "買取対象のブランドを教えてください。",
+      "name": "どのくらいの価格で買い取ってもらえますか？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "主に下記のブランドを買取しています。記載のないブランドや、ブランドが分からない家具もお気軽にご相談ください。 秋田木工・大川家具・大塚家具（IDC）・柏木工・カリモク・カリモク60・CONDE HOUSE・シラカワ・松創・大雪木工・天童木工・日進木工・浜本工芸・パモウナ・飛騨産業（キツツキ）・広松木工・松本民芸家具・マルニ木工・Actus・AD CORE・B-COMPANY・IDÉE・unico・arflex・BoConcept・Calligaris・Cassina・Fritz Hansen・Herman Miller・Kartell"
+        "text": "ご購入時の価格の1/10〜1/20程度になるのが一般的です。個人で運営しているため、リサイクルショップよりは高めにお引き取りできます。"
       }
     },
     {
@@ -406,6 +400,7 @@ footer{text-align:center;padding:2.5rem 2rem;font-size:12px;line-height:2;backgr
 <body>
 
 <div class="logo-wrap">
+  <a href="/">
   <svg viewBox="0 0 400 140" xmlns="http://www.w3.org/2000/svg" class="logo-svg logo-header">
     <text x="200" y="70" text-anchor="middle" font-family="'Cormorant Garamond','Playfair Display',Georgia,serif"
           font-size="48" font-weight="400" fill="#2C2C2A" letter-spacing="4">
@@ -417,6 +412,7 @@ footer{text-align:center;padding:2.5rem 2rem;font-size:12px;line-height:2;backgr
       matsuyama
     </text>
   </svg>
+  </a>
 </div>
 
 <div class="hero">
@@ -441,6 +437,7 @@ footer{text-align:center;padding:2.5rem 2rem;font-size:12px;line-height:2;backgr
       </svg>
       <p class="target-card-title">ブランド家具</p>
       <p class="target-card-desc">カリモク・浜本工芸・飛騨産業・マルニ木工など、家具店で購入された家具</p>
+      <p class="target-card-link"><a href="/brands.html">買取対象ブランド一覧 →</a></p>
     </div>
     <div class="target-card">
       <svg style="display:block;margin:0 auto 0.875rem" width="56" height="56" viewBox="0 0 64 64" fill="none">
@@ -481,18 +478,11 @@ footer{text-align:center;padding:2.5rem 2rem;font-size:12px;line-height:2;backgr
       <div class="flow-num-wrap"><span class="flow-num">02</span></div>
       <div>
         <p class="flow-body-title">買取金額のご連絡</p>
-        <p class="flow-body-desc">最短即日でご返信します。お伺いする前に、買取金額をお伝えします。必要に応じてお写真をお願いすることがあります。</p>
+        <p class="flow-body-desc">最短即日でご返信します。お伺いする前に買取金額をお伝えし、ご納得いただけましたら訪問日を調整します。</p>
       </div>
     </div>
     <div class="flow-item">
       <div class="flow-num-wrap"><span class="flow-num">03</span></div>
-      <div>
-        <p class="flow-body-title">日程の調整</p>
-        <p class="flow-body-desc">金額にご納得いただけましたら、ご都合に合わせて訪問日を決めます。</p>
-      </div>
-    </div>
-    <div class="flow-item">
-      <div class="flow-num-wrap"><span class="flow-num">04</span></div>
       <div>
         <p class="flow-body-title">訪問・お支払い・搬出</p>
         <p class="flow-body-desc">ご自宅へ出張し、その場で現金でお支払いのうえ、搬出まで行います。</p>
@@ -564,11 +554,7 @@ footer{text-align:center;padding:2.5rem 2rem;font-size:12px;line-height:2;backgr
   <div class="faq-list">
     <details class="faq-item">
       <summary class="faq-q">大型の家具や、運べない家具でも引き取ってもらえますか？</summary>
-        <p class="faq-a">はい。ご自宅まで出張し、こちらで搬出します。他社で「大型だから」とお断りされた家具も、ブランド家具やしっかりした作りのものであればご相談ください。</p>
-    </details>
-    <details class="faq-item">
-      <summary class="faq-q">どのくらいの価格で買い取ってもらえますか？</summary>
-        <p class="faq-a">ご購入時の価格の1/10〜1/20程度になるのが一般的です。個人で運営しているため、リサイクルショップよりは高めにお引き取りできます。</p>
+        <p class="faq-a">はい。ご自宅まで出張し、こちらで搬出します。他社で「大型だから」とお断りされた家具も、ブランド家具やしっかりした作りのものであればご相談ください。<br>ただし、幅・奥行・高さの合計が350cmを超えるものは、配送の都合でお引き取りが難しい場合があります。</p>
     </details>
     <details class="faq-item">
       <summary class="faq-q">買い取れない家具はありますか？</summary>
@@ -583,8 +569,8 @@ footer{text-align:center;padding:2.5rem 2rem;font-size:12px;line-height:2;backgr
         <p class="faq-a">はい、ご相談ください。お客様がメーカー名をご存じなくても問題ありません。お写真や、ご購入された家具店・購入時期などをお知らせいただければ、こちらでメーカーをお調べします。</p>
     </details>
     <details class="faq-item">
-      <summary class="faq-q">買取対象のブランドを教えてください。</summary>
-        <p class="faq-a">主に下記のブランドを買取しています。記載のないブランドや、ブランドが分からない家具もお気軽にご相談ください。<br>秋田木工・大川家具・大塚家具（IDC）・柏木工・カリモク・カリモク60・CONDE HOUSE・シラカワ・松創・大雪木工・天童木工・日進木工・浜本工芸・パモウナ・飛騨産業（キツツキ）・広松木工・松本民芸家具・マルニ木工・Actus・AD CORE・B-COMPANY・IDÉE・unico・arflex・BoConcept・Calligaris・Cassina・Fritz Hansen・Herman Miller・Kartell</p>
+      <summary class="faq-q">どのくらいの価格で買い取ってもらえますか？</summary>
+        <p class="faq-a">ご購入時の価格の1/10〜1/20程度になるのが一般的です。個人で運営しているため、リサイクルショップよりは高めにお引き取りできます。</p>
     </details>
     <details class="faq-item">
       <summary class="faq-q">対応エリアはどこですか？</summary>
@@ -668,7 +654,7 @@ footer{text-align:center;padding:2.5rem 2rem;font-size:12px;line-height:2;backgr
 <footer>
   © 2026 KAGU. matsuyama | 松山市 出張買取<br>
   古物商許可番号：821080001764<br>
-  <a href="/privacy.html" style="color:inherit">プライバシーポリシー</a>
+  <a href="/" style="color:inherit">トップページ</a> ｜ <a href="/brands.html" style="color:inherit">買取対象ブランド一覧</a> ｜ <a href="/privacy.html" style="color:inherit">プライバシーポリシー</a>
 </footer>
 <script>
 /* 流入元トラッキング：問い合わせメールに「どこから来たお客様か」を自動記録する */
